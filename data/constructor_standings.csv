@@ -1,0 +1,12 @@
+season,round,position,positionText,points,wins,Constructor_constructorId,Constructor_url,Constructor_name,Constructor_nationality
+2026,23,1,1,736,13,mercedes,https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One,Mercedes,German
+2026,23,2,2,545,2,ferrari,https://en.wikipedia.org/wiki/Scuderia_Ferrari,Ferrari,Italian
+2026,23,3,3,485,5,red_bull,https://en.wikipedia.org/wiki/Red_Bull_Racing,Red Bull,Austrian
+2026,23,4,4,484,3,mclaren,https://en.wikipedia.org/wiki/McLaren,McLaren,British
+2026,23,5,5,116,0,rb,https://en.wikipedia.org/wiki/Racing_Bulls,RB F1 Team,Italian
+2026,23,6,6,89,0,alpine,https://en.wikipedia.org/wiki/Alpine_F1_Team,Alpine F1 Team,French
+2026,23,7,7,32,0,haas,https://en.wikipedia.org/wiki/Haas_F1_Team,Haas F1 Team,American
+2026,23,8,8,29,0,audi,https://en.wikipedia.org/wiki/Audi_in_Formula_One,Audi,German
+2026,23,9,9,16,0,williams,https://en.wikipedia.org/wiki/Williams_Racing,Williams,British
+2026,23,10,10,7,0,aston_martin,https://en.wikipedia.org/wiki/Aston_Martin_in_Formula_One,Aston Martin,British
+2026,23,11,11,0,0,cadillac,https://en.wikipedia.org/wiki/Cadillac_in_Formula_One,Cadillac F1 Team,American

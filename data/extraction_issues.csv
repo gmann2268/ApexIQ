@@ -1,0 +1,13 @@
+endpoint,session_key,issue
+laps,11261,Resource not found: https://api.openf1.org/v1/laps?session_key=11261
+laps,11269,Resource not found: https://api.openf1.org/v1/laps?session_key=11269
+stints,11261,Resource not found: https://api.openf1.org/v1/stints?session_key=11261
+stints,11269,Resource not found: https://api.openf1.org/v1/stints?session_key=11269
+weather,11257,Resource not found: https://api.openf1.org/v1/weather?session_key=11257
+weather,11261,Resource not found: https://api.openf1.org/v1/weather?session_key=11261
+weather,11265,Resource not found: https://api.openf1.org/v1/weather?session_key=11265
+weather,11269,Resource not found: https://api.openf1.org/v1/weather?session_key=11269
+pit,11261,Resource not found: https://api.openf1.org/v1/pit?session_key=11261
+pit,11269,Resource not found: https://api.openf1.org/v1/pit?session_key=11269
+race_control,11261,Resource not found: https://api.openf1.org/v1/race_control?session_key=11261
+race_control,11269,Resource not found: https://api.openf1.org/v1/race_control?session_key=11269
